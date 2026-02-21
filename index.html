@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Правила | UvixWorld Grief 1.16.5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+
+body{
+    background:linear-gradient(135deg,#0f0f1a,#1a1a35);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Анимированный фон */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:
+      radial-gradient(circle at 20% 30%, #7f00ff44, transparent 40%),
+      radial-gradient(circle at 80% 70%, #00c3ff33, transparent 40%);
+    animation:moveBg 18s infinite alternate linear;
+    z-index:-1;
+}
+
+@keyframes moveBg{
+    from{transform:translate(0,0);}
+    to{transform:translate(-250px,-200px);}
+}
+
+header{
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+header h1{
+    font-size:48px;
+    font-weight:800;
+    background:linear-gradient(90deg,#7f00ff,#00c3ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+.section{
+    max-width:1000px;
+    margin:40px auto;
+    padding:40px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.section:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(127,0,255,0.4);
+}
+
+.section h2{
+    margin-bottom:20px;
+    color:#00c3ff;
+}
+
+.section ul{
+    list-style:none;
+}
+
+.section li{
+    margin:12px 0;
+    line-height:1.6;
+    opacity:0.9;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    opacity:0.6;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Правила сервера UvixWorld</h1>
+    <p>Grief 1.16.5</p>
+</header>
+
+<div class="section">
+    <h2>1. Общие правила</h2>
+    <ul>
+        <li>1.1 Запрещены читы и моды, дающие преимущество.</li>
+        <li>1.2 Запрещён дюп и использование багов.</li>
+        <li>1.3 Оскорбления, угрозы и токсичность — наказуемы.</li>
+        <li>1.4 Никнеймы 18+ и провокационные — запрещены.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>2. PvP и гриф</h2>
+    <ul>
+        <li>2.1 PvP разрешено вне безопасной зоны.</li>
+        <li>2.2 Гриф разрешён, кроме зон спавна.</li>
+        <li>2.3 Использование лаг-машин запрещено.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>3. Экономика</h2>
+    <ul>
+        <li>3.1 Передача самоцветов ❖ за реальные деньги запрещена.</li>
+        <li>3.2 Попытки обмана игроков — бан.</li>
+        <li>3.3 Использование эксплойтов экономики запрещено.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>4. Администрация</h2>
+    <ul>
+        <li>4.1 Администрация имеет право наказать за обход правил.</li>
+        <li>4.2 Решения администрации окончательны.</li>
+    </ul>
+</div>
+
+<footer>
+    © 2026 UvixWorld | Grief 1.16.5
+</footer>
+
+</body>
+</html>
